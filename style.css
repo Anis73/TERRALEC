@@ -1,0 +1,553 @@
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080D28;
+    color: #F5F6FA;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #D8CBB8;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.section {
+    padding: 100px 8%;
+}
+
+.eyebrow {
+    color: #F5C842;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+
+/* =========================
+   2. NAVIGATION
+========================= */
+
+.header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, rgba(43, 43, 43, 1), rgb(28, 26, 45));
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: #F5C842;
+    font-size: 30px;
+    margin-right: 8px;
+}
+
+.sz {
+    height: 3rem;
+    width: 10rem;
+}
+
+.logo-light {
+    color: #F5C842;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: white;
+}
+
+.nav .nav-contact {
+    background: #F5C842;
+    color: #080D28;
+    padding: 12px 20px;
+}
+
+.nav .nav-contact:hover {
+    background: white;
+    color: #080D28;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    position: relative;
+    background:
+        linear-gradient(135deg, rgba(41, 43, 47, 0.78), rgba(55, 48, 50, 0.55)),
+        url("https://terralec.fr/assets/img/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #F5C842;
+}
+
+.hero p {
+    color: #D0D5E4;
+    max-width: 570px;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #F5C842;
+    color: #080D28;
+}
+
+.btn-primary:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #080D28;
+}
+
+
+/* =========================
+   4. SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2,
+.about-content h2,
+.contact-content h2 {
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #AEB7D0;
+    font-size: 14px;
+}
+
+
+/* =========================
+   5. SERVICES
+========================= */
+
+.services {
+    background:
+        linear-gradient(135deg, rgba(41, 43, 47, 0.78), rgba(55, 48, 50, 0.55)),
+        url("https://cdn-s-www.republicain-lorrain.fr/images/7536484C-D29F-4913-87BB-B6C7BC6BA012/NW_raw/le-chantier-a-debute-a-spicheren-rue-des-hauteurs-photo-dr-1637589837.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: linear-gradient(135deg, rgba(15, 21, 32, 0.78), rgba(55, 48, 50, 1));
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 35px 25px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #F5C842;
+}
+
+.service-icon {
+    color: #F5C842;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #AEB7D0;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.service-card a {
+    color: #F5C842;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* =========================
+   6. ABOUT
+========================= */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    background: #F5F6FA;
+    color: #080D28;
+}
+
+.about-image {
+    min-height: 430px;
+    background:
+        url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.about-content p {
+    color: #606A80;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.about-content .btn {
+    margin-top: 15px;
+}
+
+
+/* =========================
+   7. PROJECTS
+========================= */
+
+.projects {
+    background: linear-gradient(135deg, rgba(41, 43, 47, 0.78), rgba(55, 48, 50, 0.55));
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    min-height: 350px;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(4,8,25,0.95));
+}
+
+.project-one {
+    background-image:
+        url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85");
+}
+
+.project-two {
+    background-image:
+        url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85");
+}
+
+.project-three {
+    background-image:
+        url("https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85");
+}
+
+.project-info {
+    position: relative;
+    z-index: 1;
+}
+
+.project-info span {
+    color: #F5C842;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.project-info h3 {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   8. CONTACT
+========================= */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    background: linear-gradient(135deg, rgba(41, 43, 47, 0.78), rgba(55, 48, 50, 0.55));
+}
+
+.contact-content p {
+    color: #AEB7D0;
+    margin: 20px 0 30px;
+}
+
+.contact-detail {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.contact-detail span {
+    color: #F5C842;
+    margin-right: 12px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, rgba(43, 43, 43, 0.78), rgb(28, 26, 45));
+    border: 1px solid #35416A;
+    color: white;
+    outline: none;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #F5C842;
+}
+
+.contact-form select option {
+    background: #080D28;
+}
+
+.contact-form button {
+    align-self: flex-start;
+}
+
+#form-message {
+    font-size: 13px;
+    color: #F5C842;
+}
+
+
+/* =========================
+   9. FOOTER
+========================= */
+
+.footer {
+    padding: 35px 8%;
+    background: linear-gradient(135deg, rgba(43, 43, 43, 1), rgb(28, 26, 45));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer p,
+.footer > a:last-child {
+    color: #AEB7D0;
+    font-size: 11px;
+}
+
+.footer > a:last-child:hover {
+    color: #F5C842;
+}
+
+
+/* =========================
+   10. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 35px;
+    }
+
+    .contact {
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #080D28;
+        padding: 25px 8%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        border-top: 1px solid #273052;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        min-height: 280px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 300px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
